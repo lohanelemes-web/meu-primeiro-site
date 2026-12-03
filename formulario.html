@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Participe</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="topo">
+
+          <div class="logo">
+                <img src="img/logo.png" alt="Logo do projeto">
+            </div>
+
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="pensadores.html">Pensadores</a>
+                <a href="tecnologia.html">Tecnologia e Redes sociais</a>
+                <a href="conceito.html">Temas abordados</a>
+                <a href="formulario.html">Participe</a>
+            </nav>
+
+              <div class="botoes-topo">
+
+                <a href="formulario.html">
+                    <input type="submit" value="Entrar">
+                </a>
+
+                <a href="formulario.html">
+                    <input type="submit" value="Cadastrar">
+                </a>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section>
+
+            <h1>Formulário</h1>
+
+            <p>
+                Sua opinião é muito importante para nós!
+            </p>
+
+            <div class="formulario">
+
+            <form>
+
+                <label>Nome completo:</label>
+                <input type="text" name="Nome">
+                <br>
+
+                <label>E-mail:</label>
+                <input type="email" name="Email">
+                <br>
+
+                <label>Senha:</label>
+                <input type="password" name="Senha">
+                <br>
+
+                <label>Deixe seu comentário:</label>
+                <textarea name="mensagem"></textarea>
+                <br>
+
+                 <label for="tema">Qual tema você mais gostou?</label>
+
+                <select id="tema" name="tema"       >
+
+                    <option disabled selected>Selecione um tema</option>
+                    <option>Principais pensadores</option>
+                    <option>Tecnologia e redes sociais</option>
+                    <option>Globalização</option>
+                    <option>Desigualdade social</option>
+
+                </select>
+
+
+                <p>Como você avalia nosso site?</p>
+
+                <div class="opcoes">
+
+                    <label>
+                        <input type="radio" name="avaliacao" value="Muito bom">
+                        Muito bom
+                    </label>
+
+                    <label>
+                        <input type="radio" name="avaliacao" value="Bom">
+                        Bom
+                    </label>
+
+                    <label>
+                        <input type="radio" name="avaliacao" value="Regular">
+                        Regular
+                    </label>
+
+                    <label>
+                        <input type="radio" name="avaliacao" value="Precisa melhorar">
+                        Precisa melhorar
+                    </label>
+
+                </div>
+
+                <input class="enviar" type="submit" value="Enviar">
+
+            </form>
+
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>&copy; 2026 - Sociologia Contemporânea. Todos os direitos reservados.</p>
+        <p>Projeto Integrado 1</p>
+        <p>Integrantes: Lavinny, Lohane e Caroline</p>
+
+    </footer>
+
+</body>
+</html>
